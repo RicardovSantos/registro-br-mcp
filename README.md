@@ -12,6 +12,12 @@ Servidor [MCP](https://modelcontextprotocol.io) que deixa o Claude (ou qualquer 
 
 <p align="center"><img src="docs/images/fluxo-consulta.svg" alt="Da pergunta ao vencimento do domínio" width="90%"></p>
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Os domínios meus e dos meus clientes vencem em datas diferentes, e esquecer uma renovação derruba o site. | Consulta ao RDAP e ao WHOIS públicos, sem entrar na conta, com a lista ordenada pelo vencimento mais próximo. |
+
 ## Ferramentas
 
 | Ferramenta | O que faz |
